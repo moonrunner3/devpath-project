@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F6F4EF;
+  --color-sand: #EFECE4;
+  --color-ink: #16181D;
+  --color-line: #E2DED5;
+  --color-accent: #C2410C;
+  --color-hi: #F29B5C;
+  --color-mute: #4A4D55;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  @apply bg-cream text-ink font-sans text-[17px] leading-relaxed;
+}
+
+h1, h2, h3 {
+  @apply font-display tracking-tight leading-[1.1];
+}
